@@ -13,7 +13,7 @@ Now it seems I ended up in the domain of cognitive topology, *examining AI model
 
 ## My cognitive topology essence table
 
-|  [Explora∫n](@7/0.md)  |   [Defini∫n](@7/1.md)  |  [Negotia∫n](@7/2.md)  | [Specifica∫n](@7/3.md) |   [Genera∫n](@7/4.md)  |   [Revela∫n](@7/5.md)  |  [Integra∫n](@7/6.md)  |
+|  [Explora∫n](.7/0.md)  |   [Defini∫n](.7/1.md)  |  [Negotia∫n](.7/2.md)  | [Specifica∫n](.7/3.md) |   [Genera∫n](.7/4.md)  |   [Revela∫n](.7/5.md)  |  [Integra∫n](.7/6.md)  |
 | :--------------------: | :--------------------: | :--------------------: | :--------------------: | :--------------------: | :--------------------: | :--------------------: |
 |        *Where?*        |         *When?*        |         *Who?*         |        *Which?*        |         *How?*         |         *Why?*         |         *What?*        |
 |         Sunday         |         Monday         |        Tuesday         |       Wednesday        |        Thursday        |         Friday         |        Saturday        |
