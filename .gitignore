@@ -1,4 +1,12 @@
+# Possible OS-specific files
+.Trash-*
+[Dd]esktop.ini
+.DS_Store
+
 .obsidian/*
 !.obsidian/app.json
 !.obsidian/appearance.json
 !.obsidian/snippets/VACUITY.css
+
+# Ignoring all blobs via wildcard (this way we don't drag huge model image blobs into repo)
+.ollama.models/blobs/*
